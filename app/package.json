@@ -1,0 +1,54 @@
+{
+  "name": "plugnexxt-back",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "npx nodemon app/main.js | pino-pretty",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-api-gateway": "^3.1046.0",
+    "@aws-sdk/client-cloudwatch-logs": "^3.1046.0",
+    "@aws-sdk/client-s3": "^3.1046.0",
+    "@aws-sdk/lib-storage": "^3.1046.0",
+    "@serdnam/pino-cloudwatch-transport": "^1.0.4",
+    "activedirectory2": "^2.2.0",
+    "ad-promise": "^1.6.8",
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.3",
+    "cheerio": "1.0.0-rc.12",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "html-minifier-terser": "^7.2.0",
+    "http-status": "^1.7.4",
+    "is-base64": "^1.1.0",
+    "joi": "^17.13.1",
+    "jsonwebtoken": "^9.0.1",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "mysql2": "^3.15.2",
+    "pg": "^8.22.0",
+    "pg-hstore": "^2.3.4",
+    "pino-http": "^10.1.0",
+    "sequelize": "^6.37.8",
+    "serverless-http": "^3.2.0",
+    "sharp": "^0.33.5",
+    "swagger-jsdoc": "^6.0.0",
+    "swagger-ui-express": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0",
+    "pino-pretty": "^11.0.0",
+    "sequelize-cli": "^6.6.2"
+  },
+  "overrides": {
+    "validator": "13.15.35",
+    "uuid": "^11.1.1"
+  }
+}
